@@ -26,7 +26,7 @@ RUN set -eux; \
     rm --recursive --force /var/lib/apt/lists/*; \
     \
     # Those of production that EspoCRM uses, and Xdebug.
-    install-php-extensions bcmath exif gd ldap opcache pcntl pdo_mysql zip xdebug; \
+    install-php-extensions bcmath exif gd ldap opcache pcntl pdo_mysql sockets zip xdebug; \
     \
     a2enmod rewrite; \
     \
