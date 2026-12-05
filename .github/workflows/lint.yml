@@ -33,7 +33,7 @@ jobs:
 
       - name: Renovate config
         if: ${{ !cancelled() }}
-        uses: docker://renovate/renovate:44.209.0@sha256:3609f05e0513fddd410666053c1a849397b57df40d68ec37fd747c7703222407
+        uses: docker://renovate/renovate:45.15.3@sha256:f4c70585410bf5dde200c00985dd518991257dad21d55e455e071269a0fbe726
         with:
           entrypoint: renovate-config-validator
           args: --strict
